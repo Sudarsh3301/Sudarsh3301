@@ -2,15 +2,13 @@
   <img src="./assets/readme/hero.svg" width="100%" alt="Sudarsh Chaturvedi, AI engineer. Three results: a published persona neuron ranked 1st of 344,064 in Qwen3-8B; a small model that finds the exact bad step in failed coding-agent runs 45% of the time against 12% for zero-shot Jev; a 3-neuron backdoor in an 8B model removed by pruning the 7 quietest neurons.">
 </p>
 
-I work on making frontier models reliable on real tasks. On my own time I go inside models to see what limits them, mostly on a 6 GB laptop GPU. Each project below is public and says where it stops working.
+I work on making frontier models reliable on real tasks. On my own time I go inside models to see what limits them, mostly on a 6 GB laptop GPU. Write-ups live on [gedanken.tech](https://gedanken.tech). Each project below is public and says where it stops working.
 
 ### Inside models
 
 **[one-neuron-is-all-you-need](https://github.com/Sudarsh3301/one-neuron-is-all-you-need)**: a method that finds persona neurons in Qwen3-8B. It ranks the published "Yellow Emperor" neuron 1st of 344,064 (a plain difference of means puts it 30th) and found a new neuron that makes the model speak as Napoleon. [Explorer](https://sudarsh3301.github.io/one-neuron-is-all-you-need/explorer.html)
 
 **[ghost-in-weights](https://github.com/Sudarsh3301/ghost-in-weights)**: a weight-edit backdoor (Lazarus, 2026) planted in 3 of 12,288 neurons of an 8B model's last MLP, and the defense the paper did not test. Pruning the 7 quietest neurons takes the backdoor from 75% to 0%. One model, one seed, 24 test prompts.
-
-**[dust-gpt2-probe](https://github.com/Sudarsh3301/dust-gpt2-probe)**: does a backprop-free update find descent that backprop misses? On GPT-2 124M, at about 1,000 draws its update is indistinguishable from a random direction.
 
 ### Agents on real tasks
 
@@ -35,4 +33,4 @@ I work on making frontier models reliable on real tasks. On my own time I go ins
 
 Day job: Associate Developer (Forward Deployed Engineer role) at SVAM International, building production agents for a legal AI client.
 
-[LinkedIn](https://www.linkedin.com/in/sudarsh-chaturvedi), chaturvedi.sudarsh@gmail.com
+[gedanken.tech](https://gedanken.tech) (portfolio and writing), [LinkedIn](https://www.linkedin.com/in/sudarsh-chaturvedi), chaturvedi.sudarsh@gmail.com

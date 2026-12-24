@@ -2,7 +2,7 @@
 import json, os, re, urllib.request
 
 USER = "Sudarsh3301"
-SKIP = {USER}
+SKIP = {USER, 'dust-gpt2-probe'}
 req = urllib.request.Request(
     f"https://api.github.com/users/{USER}/repos?type=owner&sort=created&direction=desc&per_page=30",
     headers={"Accept": "application/vnd.github+json",
