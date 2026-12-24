@@ -16,6 +16,8 @@ I work on making frontier models reliable on real tasks. On my own time I go ins
 
 **[agent-failure-tagger](https://github.com/Sudarsh3301/agent-failure-tagger)**: a 0.8B open model with a 20 MB fine-tune that reads a finished agent run and points at the first bad step. On coding-agent runs its first guess is exact 45% of the time, against 12% for zero-shot Jev; on tool-use runs they tie.
 
+**[forkfault](https://github.com/Sudarsh3301/forkfault)**: restores a failed agent run at any step, changes that one step and replays it, to prove which step broke. On 445 failed τ²-bench runs it picks the broken step first try 76% of the time (last-successful-action rule: 70%). In 4 replayed runs, fixing that step passed 16 of 16 replays; resuming unchanged passed 0 of 16.
+
 **[killing-cases](https://github.com/Sudarsh3301/killing-cases)**: AI agents attack a legal brief using only the docket as filed. On one real US case they found 6 of the 7 reasons the court later gave, 77 days before the ruling.
 
 ### Also
@@ -26,9 +28,9 @@ I work on making frontier models reliable on real tasks. On my own time I go ins
 ### Recently shipped
 
 <!-- recent starts -->
+- 2026-12-23: [forkfault](https://github.com/Sudarsh3301/forkfault), Counterfactual replay QA for AI agents: fork a failed run, flag the broken step, prove the fix by replay.
 - 2026-12-19: [agent-failure-tagger](https://github.com/Sudarsh3301/agent-failure-tagger), A 0.8B open model with a 20 MB LoRA fine-tune that finds the step where an AI agent's run went wrong.
 - 2026-12-05: [all-taste-is-same](https://github.com/Sudarsh3301/all-taste-is-same), Predicting someone's books from their films with an off-the-shelf LLM, with no shared customers.
-- 2026-11-12: [ghost-in-weights](https://github.com/Sudarsh3301/ghost-in-weights), Planting a 3-neuron backdoor in an 8B model (Lazarus reproduction) and removing it with fine-pruning, on a 6 GB GPU.
 <!-- recent ends -->
 
 Day job: Associate Developer (Forward Deployed Engineer role) at SVAM International, building production agents for a legal AI client.
