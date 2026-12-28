@@ -28,9 +28,9 @@ I work on making frontier models reliable on real tasks. On my own time I go ins
 ### Recently shipped
 
 <!-- recent starts -->
+- 2026-12-28: [unsaid](https://github.com/Sudarsh3301/unsaid), The 24/7 QA department for companies that ship AI products: what broke after an update, and which change did it.
 - 2026-12-26: [voice-patches](https://github.com/Sudarsh3301/voice-patches), Weight-space programming: carving specialists out of one millionth of a voice model. New moods and new people for Qwen3-TTS, 4 KB each.
 - 2026-12-23: [forkfault](https://github.com/Sudarsh3301/forkfault), Counterfactual replay QA for AI agents: fork a failed run, flag the broken step, prove the fix by replay.
-- 2026-12-19: [agent-failure-tagger](https://github.com/Sudarsh3301/agent-failure-tagger), A 0.8B open model with a 20 MB LoRA fine-tune that finds the step where an AI agent's run went wrong.
 <!-- recent ends -->
 
 Day job: Associate Developer (Forward Deployed Engineer role) at SVAM International, building production agents for a legal AI client.
